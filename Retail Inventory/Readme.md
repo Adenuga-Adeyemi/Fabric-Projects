@@ -4,7 +4,8 @@ An end-to-end retail analytics solution built in **Microsoft Fabric** using the 
 
 Processes order data to derive insights on sales trends, product performance, order value, customer behavior, and time-based analysis (year-month aggregation).
 
-![Project Architecture Overview](docs/images/architecture-overview.png)  
+<img width="2109" height="1202" alt="image" src="https://github.com/user-attachments/assets/fca44e41-5873-4524-8af8-fef91d924e88" />
+ 
 
 ##  Business Goal
 
