@@ -82,11 +82,3 @@ Connect Power BI live to the semantic model for interactive slicing & AI visuals
 ## License
 
 MIT License – feel free to fork, adapt, and use for learning or commercial projects.
-
-## 👩‍💻 Author
-
-**Adeyemi Esther**  
-Lagos, Nigeria  
-Fabric enthusiast | Data Analytics | Retail Insights
-
-Built February 2026
